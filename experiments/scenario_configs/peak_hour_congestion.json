@@ -1,0 +1,7 @@
+{
+  "scenario_name": "peak_hour_congestion",
+  "scenario_type": "peak_hour_congestion",
+  "primary_risk": "congestion_risk",
+  "description": "Recurrent peak-hour congestion. Demand is generated with a staged increasing profile to create density growth, queue accumulation, and upstream/downstream propagation.",
+  "runtime_events": []
+}

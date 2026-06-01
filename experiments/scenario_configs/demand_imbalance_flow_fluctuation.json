@@ -1,0 +1,21 @@
+{
+  "scenario_name": "demand_imbalance_flow_fluctuation",
+  "scenario_type": "demand_imbalance_flow_fluctuation",
+  "primary_risk": "instability_risk",
+  "description": "Asymmetric/fluctuating operating condition. Route demand is generated with oscillating intensity and selected long edges receive alternating speed disturbance to create stop-and-go propagation.",
+  "runtime_events": [
+    {
+      "id": "speed_wave_01",
+      "type": "speed_fluctuation",
+      "start_step": 300,
+      "end_step": 2400,
+      "target_edge_id": "auto",
+      "edge_selection": "alternating_long_edges",
+      "num_edges": 4,
+      "interval": 120,
+      "low_speed_mps": 3.0,
+      "high_speed_mps": 13.0,
+      "restore_on_end": true
+    }
+  ]
+}

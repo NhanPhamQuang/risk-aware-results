@@ -1,0 +1,7 @@
+{
+  "scenario_name": "ideal_traffic",
+  "scenario_type": "ideal_traffic",
+  "primary_risk": "low_risk_reference",
+  "description": "Ideal low-demand traffic condition. Vehicles are generated with period=2 seconds, no incident, and no runtime disturbance. This scenario is used as a stable/reference case for validating whether the system remains low-risk under normal operation.",
+  "runtime_events": []
+}

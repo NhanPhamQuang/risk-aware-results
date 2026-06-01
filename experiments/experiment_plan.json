@@ -1,0 +1,45 @@
+{
+  "description": "Report-aligned experiment plan for controller comparison.",
+  "steps": 3600,
+  "repeats": 1,
+  "control_interval": 5,
+  "print_interval": 0,
+  "nogui": true,
+  "output_root": "outputs/experiments",
+  "controllers": [
+    "fixed_time",
+    "queue_based",
+    "max_pressure",
+    "risk_aware"
+  ],
+  "scenarios": [
+    {
+      "name": "ideal_traffic",
+      "primary_risk": "low_risk_reference",
+      "config": "config/ideal_traffic.sumocfg",
+      "net_file": "network/map.net.xml",
+      "scenario_config": "experiments/scenario_configs/ideal_traffic.json"
+    },
+    {
+      "name": "peak_hour_congestion",
+      "primary_risk": "congestion_risk",
+      "config": "config/peak_hour_congestion.sumocfg",
+      "net_file": "network/map.net.xml",
+      "scenario_config": "experiments/scenario_configs/peak_hour_congestion.json"
+    },
+    {
+      "name": "incident_capacity_reduction",
+      "primary_risk": "spillback_risk",
+      "config": "config/incident_capacity_reduction.sumocfg",
+      "net_file": "network/map.net.xml",
+      "scenario_config": "experiments/scenario_configs/incident_capacity_reduction.json"
+    },
+    {
+      "name": "demand_imbalance_flow_fluctuation",
+      "primary_risk": "instability_risk",
+      "config": "config/demand_imbalance_flow_fluctuation.sumocfg",
+      "net_file": "network/map.net.xml",
+      "scenario_config": "experiments/scenario_configs/demand_imbalance_flow_fluctuation.json"
+    }
+  ]
+}

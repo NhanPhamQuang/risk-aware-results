@@ -1,0 +1,18 @@
+{
+  "scenario_name": "incident_capacity_reduction",
+  "scenario_type": "incident_capacity_reduction",
+  "primary_risk": "spillback_risk",
+  "description": "Temporary capacity reduction on a selected downstream/signalized road segment to trigger queue spillback and bottleneck propagation.",
+  "runtime_events": [
+    {
+      "id": "incident_bottleneck_01",
+      "type": "capacity_reduction",
+      "start_step": 900,
+      "end_step": 1800,
+      "target_edge_id": "auto",
+      "edge_selection": "longest_signalized",
+      "speed_mps": 2.5,
+      "restore_on_end": true
+    }
+  ]
+}
